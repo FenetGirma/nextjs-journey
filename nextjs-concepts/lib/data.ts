@@ -6,3 +6,5 @@ export async function fetching(){
  const json = await data.json();
     return json;
 }
+// method is a string that specifies the HTTP method to be used for the request like GET, POST, PUT, DELETE, etc.
+// headers is an object that contains the request headers like Content-Type, Authorization, etc.
